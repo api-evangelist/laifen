@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Laifen is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Laifen is a consumer electronics brand offering high‑speed hair dryers, electric toothbrushes, shavers and related accessories through its e‑commerce storefront. The website showcases product lines such as Swift, Air, Wave Lite and various accessories, emphasizing fast performance and modern design. While the company provides detailed product information, pricing, and purchase options, it does not expose public machine‑readable API specifications. The site is rendered with JavaScript and serves primarily as a retail portal rather than a developer platform.
 
-**Areas:** Company
+**Areas:** Company · Consumer Electronics · E-commerce · Hair Dryers · Electric Toothbrushes
 
 ## Laifen on APIs.io
 
 Everything profiled for Laifen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/laifen/](https://apis.io/providers/laifen/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Laifen GraphQL API](https://apis.io/apis/laifen/laifen-graphql-api/) — GraphQL endpoint providing access to Laifen product data.
 
 ### Published properties
 
@@ -86,29 +90,34 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.laifentech.com)
+- [Support](https://www.laifentech.com/pages/help-center)
+- [Blog](https://www.laifentech.com/pages/blog)
+- [Terms of service](https://www.laifentech.com/pages/terms-of-use)
+- [Privacy policy](https://www.laifentech.com/pages/privacy-policy)
+- [GitHub](https://github.com/laifentech)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 11.7** — emerging · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 4.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -121,9 +130,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
-| Agentic Commerce | — |
+| Agentic Commerce | platform (partial credit) |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
@@ -132,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/laifen/](https://apis.io/providers/laifen/).
 
